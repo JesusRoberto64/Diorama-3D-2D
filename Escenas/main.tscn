@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=3 uid="uid://ddjnkhcefuu60"]
+[gd_scene format=3 uid="uid://ddjnkhcefuu60"]
 
 [ext_resource type="Texture2D" uid="uid://ll5s68ocdch1" path="res://Recursos/Sprites/hansel_sheet.png" id="1_vt1rs"]
 [ext_resource type="Script" uid="uid://cgfbwjxpafb22" path="res://Logica/player.gd" id="2_0kh0y"]
@@ -149,7 +149,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_0kh0y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle backward",
 "speed": 5.0
 }, {
@@ -157,7 +157,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7xwpo")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle diagonal backward",
 "speed": 5.0
 }, {
@@ -165,7 +165,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2ia52")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle diagonal fordward",
 "speed": 5.0
 }, {
@@ -173,7 +173,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_crgrh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle fordward",
 "speed": 5.0
 }, {
@@ -181,7 +181,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_s2ilj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle side",
 "speed": 5.0
 }, {
@@ -204,7 +204,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_nyv6x")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk backward",
 "speed": 5.0
 }, {
@@ -227,7 +227,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_y8e5y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk diagonal backward",
 "speed": 5.0
 }, {
@@ -250,7 +250,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8qua0")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk diagonal fordward",
 "speed": 5.0
 }, {
@@ -273,7 +273,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hqkrr")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk fordward",
 "speed": 5.0
 }, {
@@ -296,14 +296,14 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q236w")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk side",
 "speed": 5.0
 }]
 
-[node name="main" type="Node2D"]
+[node name="main" type="Node2D" unique_id=235894785]
 
-[node name="player" type="AnimatedSprite2D" parent="."]
+[node name="player" type="AnimatedSprite2D" parent="." unique_id=32979164]
 visible = false
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_vt1rs")
@@ -313,7 +313,7 @@ script = ExtResource("2_0kh0y")
 MAX_ACCEL = 2.0
 releace_time = 0.1
 
-[node name="player2" type="AnimatedSprite2D" parent="."]
+[node name="player2" type="AnimatedSprite2D" parent="." unique_id=1784857711]
 position = Vector2(25, 1)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_vt1rs")

@@ -8,11 +8,15 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="Diorama-3d-2d"
-run/main_scene="uid://cng1jxfdc7jj3"
-config/features=PackedStringArray("4.4", "Mobile")
+run/main_scene="uid://5s1k7v4l040g"
+config/features=PackedStringArray("4.7", "Mobile")
 run/max_fps=25
 config/icon="res://icon.svg"
 
